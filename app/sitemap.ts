@@ -1,0 +1,1 @@
+import type {MetadataRoute} from 'next';import {profile,projects} from './data';export default function sitemap():MetadataRoute.Sitemap{return profile.siteUrl?[{url:profile.siteUrl},...projects.map(p=>({url:new URL('/projects/'+p.slug,profile.siteUrl).href}))]:[]}
