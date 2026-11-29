@@ -17,4 +17,4 @@ export const projects=[
 ];
 export const designProjectNames={hld:['URL Shortener','Load Balancer & Horizontal Scaling','Caching with Redis','Distributed Messaging with Kafka / SNS / SQS','Distributed Transactions & Saga','API Gateway & Authentication','Object Storage Architecture','Scalable WebSocket / Chat Architecture'],lld:['Parking Lot','ATM Machine','Task Management System','Publish–Subscribe System','Strategy Design Pattern','State Design Pattern','OOP & SOLID Design'],llm:['RAG / Document Q&A Pipeline','LangChain Prompt & Retrieval Chains','LangGraph Stateful Chatbot','Tool-Calling AI Agent','ChatPromptTemplate & Conversation Memory','LangSmith Tracing and Evaluation']};
 
-export const certifications=['AWS Certified Cloud Practitioner','AWS Certified Solutions Architect – Associate','AWS Certified Developer – Associate'];
+export const certifications=['AWS Certified Cloud Practitioner','AWS Certified Solutions Architect – Associate'];
