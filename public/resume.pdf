@@ -12,17 +12,15 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
 endobj
 5 0 obj
-<< /Length 1148 >>
+<< /Length 1557 >>
 stream
 BT
-/F1 10 Tf
-50 790 Td
-14 TL
+/F1 9 Tf
+40 790 Td
+12 TL
 (Kovvuru Sai Bala Krishna Charan) Tj
 T*
-(Senior Full Stack and Cloud Engineer | Bengaluru, India) Tj
-T*
-(LinkedIn: linkedin.com/in/kovvuru-sai-bala-krishna-charan-b0b8b5180/) Tj
+(Full Stack, Cloud and Distributed Systems Engineer | Bengaluru, India) Tj
 T*
 (Portfolio: kovvuru-sai-bala-krishna-charan.vercel.app) Tj
 T*
@@ -30,39 +28,53 @@ T*
 T*
 (PROFILE) Tj
 T*
-(5+ years in enterprise full stack, cloud and backend application engineering.) Tj
+(5+ years in enterprise applications, modernisation and cloud engineering.) Tj
+T*
+(Experience in Angular microfrontends, Spring Boot, Node.js and AWS.) Tj
+T*
+(Hands-on system-design and AI retrieval / agent workflow studies.) Tj
 T*
 () Tj
 T*
-(EXPERIENCE) Tj
+(PROFESSIONAL EXPERIENCE) Tj
 T*
-(JK Technosoft \(JK Tech\) | Consultant / Software Engineer | 2025 - Present) Tj
+(JK Technosoft \(JK Tech\) | Consultant / Software Engineer | 2025-Present) Tj
 T*
-(AI observability, content mapping, authentication and enterprise APIs.) Tj
+(Distributed services with asynchronous workflows and eventual consistency.) Tj
 T*
-(Tricon Infotech | Senior Software Engineer | Aug 2021 - Apr 2025) Tj
+(AI observability, content mapping, identity upgrades and enterprise APIs.) Tj
 T*
-(AWS migration, Terraform, Node.js, Angular and production support.) Tj
+(Tricon Infotech | Senior Software Engineer | Aug 2021-Apr 2025) Tj
+T*
+(Taylor & Francis: legacy Angular migration, microfrontend architecture.) Tj
+T*
+(Spring Boot backends, AWS/Terraform migration, SonarCloud and New Relic.) Tj
 T*
 () Tj
 T*
-(SKILLS) Tj
+(SYSTEM DESIGN PROJECTS \(HANDS-ON PRACTICE\)) Tj
 T*
-(Node.js, TypeScript, Angular, React, Java, Python, AWS, Terraform) Tj
+(HLD: URL Shortener, Scaling, Cache, Messaging, Saga, Storage, APIs.) Tj
 T*
-(PostgreSQL, MongoDB, Redis, Kafka, SQS, SNS, OpenTelemetry) Tj
+(LLD: Parking Lot, ATM, Task Manager, Pub/Sub, Strategy, State.) Tj
+T*
+() Tj
+T*
+(GENAI ENGINEERING STUDIES) Tj
+T*
+(RAG pipelines, LangChain, LangGraph, LangSmith, vector retrieval,) Tj
+T*
+(embeddings, ChatPromptTemplate, agent tool-calling and tracing.) Tj
 T*
 () Tj
 T*
 (EDUCATION) Tj
 T*
-(BE Electronics and Communication | Vasavi College of Engineering | 2021) Tj
-T*
-(CGPA 8.11 | Recognition: Best Developer of the Quarter) Tj
+(BE ECE | Vasavi College of Engineering | 2021 | CGPA 8.11) Tj
 T*
 () Tj
 T*
-(NOTE: Draft resume - verify details and replace with your current resume.) Tj
+(Draft resume: review and replace with a final verified version.) Tj
 ET
 endstream
 endobj
@@ -77,5 +89,5 @@ xref
 trailer
 << /Size 6 /Root 1 0 R >>
 startxref
-1510
+1919
 %%EOF
