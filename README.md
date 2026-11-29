@@ -1,16 +1,61 @@
-# Krishna Charan — Developer Portfolio
+# Kovvuru Sai Bala Krishna Charan — Developer Portfolio
 
-Live website: https://kovvuru-sai-bala-krishna-charan.vercel.app
+**Live website:** https://kovvuru-sai-bala-krishna-charan.vercel.app
 
-Next.js 15, TypeScript, Tailwind CSS, Framer Motion. Professional portfolio and project case studies.
+Personal portfolio built with **Next.js 15, React 19, TypeScript, Tailwind CSS, and Framer Motion**.
 
-## Local setup
+## Pages and features
+
+- Responsive home page with experience, technical skills, education, achievements and contact links
+- Five project case studies at `/projects/[slug]` with conceptual architecture diagrams
+- Light/dark colour-theme toggle
+- SEO metadata, `robots.txt` and sitemap
+- Draft downloadable resume at `/resume.pdf`
+
+## Edit portfolio information
+
+| File | Edit |
+| --- | --- |
+| `app/data.ts` | Name, role, profile links, skills, project case studies |
+| `components/Portfolio.tsx` | Hero, experience, education, achievements, home page layout |
+| `app/projects/[slug]/page.tsx` | Detailed case-study page structure and diagram |
+| `app/globals.css` | Colours, spacing, typography and responsive styles |
+| `public/resume.pdf` | Replace with your final, verified resume |
+| `app/layout.tsx` | SEO metadata |
+
+## Run locally
+
+Requires Node.js 20 or 22.
 
 ```bash
+git clone https://github.com/saibalakrishnacharan/developer-portfolio.git
+cd developer-portfolio
 npm install
 npm run dev
 ```
 
-The deployed site currently lives in the Vercel project `developer-portfolio`. GitHub auto-deployment integration is not yet enabled; changes pushed to this repository do not update the live site until it is linked to Vercel.
+Open http://localhost:3000.
 
-Content is based on professional experience and illustrative, non-confidential architecture diagrams.
+Before publishing changes, verify the production build:
+
+```bash
+npm run build
+```
+
+## Publishing future updates
+
+The current Vercel site was **deployed directly**, not from this GitHub repository. This means **committing to GitHub alone will not update your live site** until Git integration is configured.
+
+To enable automatic deployment, open your existing `developer-portfolio` project in the Vercel dashboard, go to **Settings → Git**, and connect the **personal** repository `saibalakrishnacharan/developer-portfolio`. Select the `main` production branch. Avoid importing it as a second project.
+
+Then each push to `main` should trigger a production deployment of this source.
+
+Make sure the Vercel production environment includes:
+
+```bash
+NEXT_PUBLIC_SITE_URL=https://kovvuru-sai-bala-krishna-charan.vercel.app
+```
+
+> The included resume is a **draft**. Review and replace it with the final approved document before sharing the site with recruiters. Project architecture diagrams are illustrative rather than confidential production diagrams.
+
+No ChatGPT/OpenAI attribution is included in the website.
