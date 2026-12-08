@@ -1,20 +1,347 @@
-export const profile={name:'Kovvuru Sai Bala Krishna Charan',shortName:'Krishna Charan',role:'Senior Full Stack & Cloud Engineer',location:'Bengaluru, India',linkedin:'https://www.linkedin.com/in/kovvuru-sai-bala-krishna-charan-b0b8b5180/',github:'https://github.com/saibalakrishnacharan/developer-portfolio',email:'',resume:'/resume.pdf',siteUrl:process.env.NEXT_PUBLIC_SITE_URL || 'https://kovvuru-sai-bala-krishna-charan.vercel.app'};
-export const skills=[['Backend','Node.js','NestJS','Express.js','Java','Spring Boot','Python','FastAPI'],['Frontend','Angular','React','TypeScript','JavaScript','RxJS','HTML & CSS'],['Cloud & DevOps','AWS','Terraform','Docker','GitHub Actions','CI/CD'],['Data & messaging','PostgreSQL','MongoDB','Redis','Kafka','SQS','SNS'],['AI & observability','LiteLLM','OpenTelemetry','Grafana','Tempo','CloudWatch','New Relic','SonarCloud'],['System Design','HLD','LLD','OOP','SOLID','Strategy','State Pattern','Event-driven architecture','Saga','CAP / eventual consistency','Caching','Load balancing'],['AI & RAG','LangChain','LangGraph','LangSmith','RAG pipelines','Embeddings','Vector retrieval','Document chunking','ChatPromptTemplate','Tool calling','Conversational agents','AI evaluation']];
-export const projects=[
-{slug:'cloud-migration',title:'Enterprise cloud migration',category:'Cloud',company:'Tricon Infotech',summary:'Taylor & Francis enterprise modernisation: legacy Angular migration, microfrontend architecture, Spring Boot backend services and AWS cloud migration.',problem:'Legacy infrastructure and interconnected services made migration, networking and repeatable deployments challenging.',approach:['Worked on migration of legacy Angular applications and microfrontend-based application architecture.','Developed and maintained Spring Boot backend services supporting frontend experiences.','Used SonarCloud for code-quality analysis and New Relic for application observability.','Created reusable Terraform infrastructure modules.','Worked on private networking, cross-account connectivity, load balancing and asynchronous processing.','Investigated database timeouts, OpenSearch throttling and IAM failures.','Identified NAT gateway and public IPv4 cost optimisation opportunities.'],impact:'Improved deployment repeatability, operational visibility and infrastructure maintainability.',stack:['Angular','Microfrontends','Spring Boot','AWS','Terraform','SonarCloud','New Relic','PostgreSQL','SQS','SNS','OpenSearch'],diagram:['Clients','Load balancer','Application services','RDS / S3 / SQS'],tradeoff:'Private networking improves isolation but adds connectivity and cost considerations.'},
-{slug:'ai-observability',title:'AI integration & observability',category:'AI',company:'JK Tech',summary:'Distributed tracing for AI-powered enterprise applications.',problem:'Requests spanning services and LLM integrations were difficult to diagnose.',approach:['Worked on OpenTelemetry instrumentation and LiteLLM integration.','Validated distributed traces and investigated instrumentation issues.','Used Grafana and Tempo to explore request flows and failures.','Contributed to production fixes and deployment validation.'],impact:'Improved visibility into AI request flows and supported more effective troubleshooting.',stack:['LiteLLM','OpenTelemetry','Grafana','Tempo','Python'],diagram:['Application','LiteLLM gateway','LLM provider','Telemetry / Tempo'],tradeoff:'Telemetry must balance diagnostic detail against overhead and sensitive data exposure.'},
-{slug:'content-mapper',title:'Smart content mapper',category:'Frontend',company:'JK Tech',summary:'Complex enterprise content extraction and grouping workflows.',problem:'Asynchronous interactions and persistent UI state required careful coordination.',approach:['Enhanced Angular content suggestion and extraction workflows.','Used IndexedDB for client-side persistence.','Implemented group assignment and conditional action enablement.','Addressed edge cases and regression issues.'],impact:'Supported more consistent application state and reliable user workflows.',stack:['Angular','TypeScript','IndexedDB','RxJS','REST APIs'],diagram:['User interface','Angular state','IndexedDB / API','Content workflows'],tradeoff:'Local persistence improves responsiveness but requires state reconciliation.'},
-{slug:'identity-modernisation',title:'Authentication modernisation',category:'Backend',company:'JK Tech',summary:'Phased enterprise identity platform upgrades.',problem:'Authentication upgrades require compatibility validation and careful rollout planning.',approach:['Reviewed FusionAuth version changes and compatibility requirements.','Worked on phased environment upgrade planning.','Validated authentication flows and application integrations through smoke testing.'],impact:'Supported identity platform maintainability and reduced upgrade-related operational risk.',stack:['FusionAuth','OAuth 2.0','OIDC','JWT','DevOps'],diagram:['Client','Identity provider','Token validation','Protected APIs'],tradeoff:'Upgrade velocity must be balanced against authentication availability and compatibility.'},
-{slug:'sustainability-platform',title:'ESG & sustainability platform',category:'Backend',company:'JK Tech',summary:'Enterprise sustainability disclosure and core API work in a distributed, eventually consistent platform.',problem:'Enterprise disclosure workflows require maintainable APIs and clear domain boundaries.',approach:['Worked within distributed services using asynchronous communication and eventual-consistency patterns.','Contributed to GRESB disclosure and core API engineering initiatives.','Collaborated with product and engineering teams on requirements and implementation.','Worked on maintainable enterprise data-management capabilities.'],impact:'Contributed to ongoing platform engineering and disclosure capabilities; quantified outcomes are not available.',stack:['Distributed systems','Eventual consistency','API development','Enterprise systems','System design','Agile'],diagram:['Disclosure UI','Core API','Domain services','Data layer'],tradeoff:'Domain-specific requirements need to be balanced against reusable platform interfaces.'},
-{"slug":"parking-lot-lld","title":"Parking Lot System — LLD","category":"System Design","company":"Hands-on system-design exercises","summary":"Vehicle classes, floors, slots, tickets and gate flows; object-oriented models and slot allocation.","problem":"Design a maintainable solution with explicit state, component responsibilities and operational trade-offs.","approach":["Vehicle classes, floors, slots, tickets and gate flows; object-oriented models and slot allocation.","Explored component boundaries, data flows, interfaces, failures and design trade-offs.","Practised the system design as an engineering exercise; no independent production deployment is claimed."],"impact":"OOP, SOLID and Strategy pattern","stack":["TypeScript","HLD / LLD","SOLID","Distributed Systems"],"diagram":["Entry Gate","Slot Allocator","Ticket","Payment / Exit"],"tradeoff":"Balance complexity, reliability, maintainability and real-world scaling constraints."},
-{"slug":"atm-lld","title":"ATM Machine — LLD","category":"System Design","company":"Hands-on system-design exercises","summary":"ATM states, PIN authentication, account transactions and dispenser workflows; considered recovery and concurrency.","problem":"Design a maintainable solution with explicit state, component responsibilities and operational trade-offs.","approach":["ATM states, PIN authentication, account transactions and dispenser workflows; considered recovery and concurrency.","Explored component boundaries, data flows, interfaces, failures and design trade-offs.","Practised the system design as an engineering exercise; no independent production deployment is claimed."],"impact":"State pattern, transactional correctness","stack":["TypeScript","HLD / LLD","SOLID","Distributed Systems"],"diagram":["Card / PIN","ATM State","Bank Transaction","Dispense / Exit"],"tradeoff":"Balance complexity, reliability, maintainability and real-world scaling constraints."},
-{"slug":"task-management-lld","title":"Task Management — LLD","category":"System Design","company":"Hands-on system-design exercises","summary":"Task entities, assignment, status transitions, search, sorting, pagination and concurrent changes.","problem":"Design a maintainable solution with explicit state, component responsibilities and operational trade-offs.","approach":["Task entities, assignment, status transitions, search, sorting, pagination and concurrent changes.","Explored component boundaries, data flows, interfaces, failures and design trade-offs.","Practised the system design as an engineering exercise; no independent production deployment is claimed."],"impact":"Domain modelling and Strategy pattern","stack":["TypeScript","HLD / LLD","SOLID","Distributed Systems"],"diagram":["Task UI","Search / Sort","Task Service","Database"],"tradeoff":"Balance complexity, reliability, maintainability and real-world scaling constraints."},
-{"slug":"pubsub-lld","title":"Publish–Subscribe System — LLD","category":"System Design","company":"Hands-on system-design exercises","summary":"Topics, subscribers, subscription mapping, dispatch, durable versus ephemeral delivery and retry handling.","problem":"Design a maintainable solution with explicit state, component responsibilities and operational trade-offs.","approach":["Topics, subscribers, subscription mapping, dispatch, durable versus ephemeral delivery and retry handling.","Explored component boundaries, data flows, interfaces, failures and design trade-offs.","Practised the system design as an engineering exercise; no independent production deployment is claimed."],"impact":"Observer, Pub/Sub, Kafka, SQS and Redis Streams","stack":["TypeScript","HLD / LLD","SOLID","Distributed Systems"],"diagram":["Publisher","Broker / Topic","Subscriptions","Consumers"],"tradeoff":"Balance complexity, reliability, maintainability and real-world scaling constraints."},
-{"slug":"url-shortener-hld","title":"URL Shortener — HLD","category":"System Design","company":"Hands-on system-design exercises","summary":"Read-heavy URL redirects, API contracts, short-code generation, capacity planning, caching and data persistence.","problem":"Design a maintainable solution with explicit state, component responsibilities and operational trade-offs.","approach":["Read-heavy URL redirects, API contracts, short-code generation, capacity planning, caching and data persistence.","Explored component boundaries, data flows, interfaces, failures and design trade-offs.","Practised the system design as an engineering exercise; no independent production deployment is claimed."],"impact":"Caching, load balancing and database indexing","stack":["TypeScript","HLD / LLD","SOLID","Distributed Systems"],"diagram":["Client","Load Balancer","Redis / API","URL Store"],"tradeoff":"Balance complexity, reliability, maintainability and real-world scaling constraints."},
-{"slug":"distributed-systems-hld","title":"Distributed Systems Reliability Lab — HLD","category":"System Design","company":"Hands-on system-design exercises","summary":"Load balancing, horizontal scaling, Redis caching, replication, idempotency, message ordering, DLQ, outbox and Saga workflows.","problem":"Design a maintainable solution with explicit state, component responsibilities and operational trade-offs.","approach":["Load balancing, horizontal scaling, Redis caching, replication, idempotency, message ordering, DLQ, outbox and Saga workflows.","Explored component boundaries, data flows, interfaces, failures and design trade-offs.","Practised the system design as an engineering exercise; no independent production deployment is claimed."],"impact":"HLD exercises for reliable and eventually consistent services","stack":["TypeScript","HLD / LLD","SOLID","Distributed Systems"],"diagram":["Gateway","Services","Queue / Cache","Database"],"tradeoff":"Balance complexity, reliability, maintainability and real-world scaling constraints."},
-{"slug":"rag-pipeline","title":"Document Q&A & RAG Pipeline","category":"AI","company":"Independent AI learning / prototypes","summary":"Document loading, chunking, embeddings, vector retrieval and grounded prompt construction explored through LangChain workflows.","problem":"Design a maintainable solution with explicit state, component responsibilities and operational trade-offs.","approach":["Document loading, chunking, embeddings, vector retrieval and grounded prompt construction explored through LangChain workflows.","Explored component boundaries, data flows, interfaces, failures and design trade-offs.","Practised the system design as an engineering exercise; no independent production deployment is claimed."],"impact":"RAG pipeline and ChatPromptTemplate exploration","stack":["LangChain","LangGraph","LangSmith","RAG","Python"],"diagram":["Documents","Chunks / Embed","Retriever","LLM Answer"],"tradeoff":"Balance complexity, reliability, maintainability and real-world scaling constraints."},
-{"slug":"langgraph-agents","title":"LangGraph Stateful Chatbot & Agents","category":"AI","company":"Independent AI learning / prototypes","summary":"LangGraph state, conditional edges, tool calling, chat memory, structured responses and LangSmith tracing/evaluation patterns.","problem":"Design a maintainable solution with explicit state, component responsibilities and operational trade-offs.","approach":["LangGraph state, conditional edges, tool calling, chat memory, structured responses and LangSmith tracing/evaluation patterns.","Explored component boundaries, data flows, interfaces, failures and design trade-offs.","Practised the system design as an engineering exercise; no independent production deployment is claimed."],"impact":"Hands-on AI agent and conversational workflow studies","stack":["LangChain","LangGraph","LangSmith","RAG","Python"],"diagram":["Chat Input","Graph State","Retrieval / Tools","LLM / Tracing"],"tradeoff":"Balance complexity, reliability, maintainability and real-world scaling constraints."}
-];
-export const designProjectNames={hld:['URL Shortener','Load Balancer & Horizontal Scaling','Caching with Redis','Distributed Messaging with Kafka / SNS / SQS','Distributed Transactions & Saga','API Gateway & Authentication','Object Storage Architecture','Scalable WebSocket / Chat Architecture'],lld:['Parking Lot','ATM Machine','Task Management System','Publish–Subscribe System','Strategy Design Pattern','State Design Pattern','OOP & SOLID Design'],llm:['RAG / Document Q&A Pipeline','LangChain Prompt & Retrieval Chains','LangGraph Stateful Chatbot','Tool-Calling AI Agent','ChatPromptTemplate & Conversation Memory','LangSmith Tracing and Evaluation']};
+export const profile = {
+  name: 'Kovvuru Sai Bala Krishna Charan',
+  shortName: 'Krishna Charan',
+  role: 'Senior Full Stack Software Engineer',
+  location: 'Bengaluru, India',
+  linkedin: 'https://www.linkedin.com/in/kovvuru-sai-bala-krishna-charan-b0b8b5180/',
+  github: 'https://github.com/saibalakrishnacharan/developer-portfolio',
+  email: 'saibalakrishna7799@gmail.com',
+  resume: '/Sai_Bala_Krishna_Charan_Kovvuru_Resume.pdf',
+  siteUrl: process.env.NEXT_PUBLIC_SITE_URL || 'https://kovvuru-sai-bala-krishna-charan.vercel.app',
+};
 
-export const certifications=['AWS Certified Cloud Practitioner','AWS Certified Solutions Architect – Associate'];
+export const skills = [
+  ['Backend', 'Python', 'FastAPI', 'Node.js', 'NestJS', 'Express.js', 'Java', 'Spring Boot', 'REST APIs'],
+  ['Frontend', 'JavaScript', 'TypeScript', 'Angular', 'React', 'RxJS', 'Nx', 'Webpack Module Federation'],
+  ['Cloud & DevOps', 'AWS', 'Docker', 'Kubernetes', 'Terraform', 'Helm', 'GitHub Actions', 'CI/CD'],
+  ['Data & messaging', 'PostgreSQL', 'MongoDB', 'MySQL', 'Redis', 'Weaviate', 'Kafka', 'RabbitMQ', 'SQS', 'SNS'],
+  ['AI & observability', 'LiteLLM', 'OpenTelemetry', 'Grafana', 'Tempo', 'LangChain', 'LangGraph', 'MCP', 'RAG'],
+  ['System Design', 'HLD', 'LLD', 'OOP', 'SOLID', 'Microservices', 'CQRS', 'Event-driven architecture'],
+];
+
+export const platformArchitecture = {
+  title: 'Enterprise platform stack',
+  subtitle:
+    'How NestJS product microservices and Python/FastAPI AI services fit together with shared data, messaging and cloud infrastructure.',
+  frontend: {
+    title: 'Frontend Applications',
+    items: ['Angular', 'TypeScript', 'Nx', 'Microfrontends'],
+  },
+  backends: [
+    {
+      title: 'Node.js / NestJS',
+      subtitle: 'Core product platform',
+      tone: 'node' as const,
+      items: [
+        'IAM & Authentication',
+        'Organizations & Deals',
+        'Data Room & Data I/O',
+        'Workflow & Scheduling',
+        'Notifications & WebSockets',
+        'Integration & Batch Processing',
+      ],
+    },
+    {
+      title: 'Python / FastAPI',
+      subtitle: 'AI & document intelligence',
+      tone: 'python' as const,
+      items: [
+        'AI Service',
+        'Data Explorer Search',
+        'Data Export & Pagination',
+        'Document Extraction',
+        'MCP & Agent Services',
+        'LLM & Job Orchestration',
+      ],
+    },
+  ],
+  data: {
+    title: 'Data & Messaging Layer',
+    stores: ['MongoDB', 'PostgreSQL', 'Weaviate', 'Redis'],
+    messaging: ['Kafka', 'RabbitMQ'],
+  },
+  cloud: {
+    title: 'Cloud & Infrastructure',
+    items: ['AWS', 'Docker', 'Kubernetes', 'Helm', 'CI/CD'],
+  },
+  observability: {
+    title: 'Observability & Monitoring',
+    items: ['LiteLLM', 'OpenTelemetry', 'Grafana', 'Tempo'],
+  },
+  image: '/diagrams/platform-architecture.png',
+};
+
+export const projects = [
+  {
+    slug: 'data-explorer-mongo',
+    title: 'Data Explorer query optimisation',
+    category: 'Backend',
+    company: 'JK Tech · Inveniam',
+    summary:
+      'Windowed MongoDB Phase-1 scanning and compound-index backfill so Data Explorer search/export no longer pays full-org aggregation cost.',
+    problem:
+      'Large orgs saw multi-second dataartefacts queries because Phase-1 aggregated and IAM-checked the entire isLatest result set per page.',
+    approach: [
+      'Windowed Mongo $match / $sort / $project in batches of 200 before IAM filtering.',
+      'Used count_documents for pager totals while keeping returned rows IAM-gated.',
+      'Added compound index { isLatest, organizationId, createdAt } for IXSCAN on match+sort.',
+      'Ensured catalog indexes on org Mongo connect/reconnect and provided an indexes-only backfill script.',
+      'Fixed export iam_partial accumulation across windowed IAM batches.',
+    ],
+    impact:
+      'Bounded Phase-1 work per page, safer export partial handling, and index backfill without a full typed-value migrate.',
+    stack: ['Python', 'FastAPI', 'MongoDB', 'NestJS', 'IAM', 'uv'],
+    diagram: ['Data Explorer UI', 'AI Service / FastAPI', 'Windowed Mongo + IAM', 'Data Room index catalog'],
+    tradeoff: 'Pager totals are pre-IAM and may be slightly higher than historical post-IAM-only totals.',
+  },
+  {
+    slug: 'cloud-migration',
+    title: 'Enterprise cloud migration',
+    category: 'Cloud',
+    company: 'Tricon Infotech',
+    summary:
+      'Taylor & Francis enterprise modernisation: legacy Angular migration, microfrontend architecture, backend services and AWS cloud migration.',
+    problem:
+      'Legacy infrastructure and interconnected services made migration, networking and repeatable deployments challenging.',
+    approach: [
+      'Worked on migration of legacy Angular applications and microfrontend-based application architecture.',
+      'Contributed to Python, Node.js and Java backend services supporting publishing workflows.',
+      'Used SonarCloud for code-quality analysis and New Relic for application observability.',
+      'Created reusable Terraform infrastructure modules.',
+      'Reduced hosting infrastructure costs by ~90% migrating from Elastic Beanstalk to S3 + CloudFront.',
+    ],
+    impact: 'Improved deployment repeatability, operational visibility and infrastructure cost efficiency.',
+    stack: ['Angular', 'Microfrontends', 'Python', 'Node.js', 'AWS', 'Terraform', 'PostgreSQL'],
+    diagram: ['Clients', 'Load balancer', 'Application services', 'RDS / S3 / SQS'],
+    tradeoff: 'Private networking improves isolation but adds connectivity and cost considerations.',
+  },
+  {
+    slug: 'ai-observability',
+    title: 'AI integration & observability',
+    category: 'AI',
+    company: 'JK Tech',
+    summary: 'Distributed tracing for AI-powered enterprise applications.',
+    problem: 'Requests spanning services and LLM integrations were difficult to diagnose.',
+    approach: [
+      'Worked on OpenTelemetry instrumentation and LiteLLM integration.',
+      'Validated distributed traces and investigated instrumentation issues.',
+      'Used Grafana and Tempo to explore request flows and failures.',
+      'Contributed to production fixes and deployment validation.',
+    ],
+    impact: 'Improved visibility into AI request flows and supported more effective troubleshooting.',
+    stack: ['LiteLLM', 'OpenTelemetry', 'Grafana', 'Tempo', 'Python'],
+    diagram: ['Application', 'LiteLLM gateway', 'LLM provider', 'Telemetry / Tempo'],
+    tradeoff: 'Telemetry must balance diagnostic detail against overhead and sensitive data exposure.',
+  },
+  {
+    slug: 'content-mapper',
+    title: 'Smart content mapper',
+    category: 'Frontend',
+    company: 'JK Tech',
+    summary: 'Complex enterprise content extraction and grouping workflows.',
+    problem: 'Asynchronous interactions and persistent UI state required careful coordination.',
+    approach: [
+      'Enhanced Angular content suggestion and extraction workflows.',
+      'Used IndexedDB for client-side persistence.',
+      'Implemented group assignment and conditional action enablement.',
+      'Addressed edge cases and regression issues.',
+    ],
+    impact: 'Supported more consistent application state and reliable user workflows.',
+    stack: ['Angular', 'TypeScript', 'IndexedDB', 'RxJS', 'REST APIs'],
+    diagram: ['User interface', 'Angular state', 'IndexedDB / API', 'Content workflows'],
+    tradeoff: 'Local persistence improves responsiveness but requires state reconciliation.',
+  },
+  {
+    slug: 'identity-modernisation',
+    title: 'Authentication modernisation',
+    category: 'Backend',
+    company: 'JK Tech',
+    summary: 'Phased enterprise identity platform upgrades.',
+    problem: 'Authentication upgrades require compatibility validation and careful rollout planning.',
+    approach: [
+      'Reviewed FusionAuth version changes and compatibility requirements.',
+      'Worked on phased environment upgrade planning.',
+      'Validated authentication flows and application integrations through smoke testing.',
+    ],
+    impact: 'Supported identity platform maintainability and reduced upgrade-related operational risk.',
+    stack: ['FusionAuth', 'OAuth 2.0', 'OIDC', 'JWT', 'DevOps'],
+    diagram: ['Client', 'Identity provider', 'Token validation', 'Protected APIs'],
+    tradeoff: 'Upgrade velocity must be balanced against authentication availability and compatibility.',
+  },
+  {
+    slug: 'sustainability-platform',
+    title: 'ESG & sustainability platform',
+    category: 'Backend',
+    company: 'JK Tech',
+    summary:
+      'Enterprise sustainability disclosure and core API work in a distributed, eventually consistent platform.',
+    problem: 'Enterprise disclosure workflows require maintainable APIs and clear domain boundaries.',
+    approach: [
+      'Worked within distributed services using asynchronous communication and eventual-consistency patterns.',
+      'Contributed to GRESB disclosure and core API engineering initiatives.',
+      'Collaborated with product and engineering teams on requirements and implementation.',
+    ],
+    impact:
+      'Contributed to ongoing platform engineering and disclosure capabilities; quantified outcomes are not available.',
+    stack: ['Distributed systems', 'Eventual consistency', 'API development', 'NestJS'],
+    diagram: ['Disclosure UI', 'Core API', 'Domain services', 'Data layer'],
+    tradeoff: 'Domain-specific requirements need to be balanced against reusable platform interfaces.',
+  },
+  {
+    slug: 'parking-lot-lld',
+    title: 'Parking Lot System — LLD',
+    category: 'System Design',
+    company: 'Hands-on system-design exercises',
+    summary: 'Vehicle classes, floors, slots, tickets and gate flows; object-oriented models and slot allocation.',
+    problem: 'Design a maintainable solution with explicit state, component responsibilities and operational trade-offs.',
+    approach: [
+      'Vehicle classes, floors, slots, tickets and gate flows; object-oriented models and slot allocation.',
+      'Explored component boundaries, data flows, interfaces, failures and design trade-offs.',
+    ],
+    impact: 'OOP, SOLID and Strategy pattern',
+    stack: ['TypeScript', 'HLD / LLD', 'SOLID'],
+    diagram: ['Entry Gate', 'Slot Allocator', 'Ticket', 'Payment / Exit'],
+    tradeoff: 'Balance complexity, reliability, maintainability and real-world scaling constraints.',
+  },
+  {
+    slug: 'atm-lld',
+    title: 'ATM Machine — LLD',
+    category: 'System Design',
+    company: 'Hands-on system-design exercises',
+    summary: 'ATM states, PIN authentication, account transactions and dispenser workflows; considered recovery and concurrency.',
+    problem: 'Design a maintainable solution with explicit state, component responsibilities and operational trade-offs.',
+    approach: [
+      'ATM states, PIN authentication, account transactions and dispenser workflows; considered recovery and concurrency.',
+    ],
+    impact: 'State pattern, transactional correctness',
+    stack: ['TypeScript', 'HLD / LLD', 'SOLID'],
+    diagram: ['Card / PIN', 'ATM State', 'Bank Transaction', 'Dispense / Exit'],
+    tradeoff: 'Balance complexity, reliability, maintainability and real-world scaling constraints.',
+  },
+  {
+    slug: 'task-management-lld',
+    title: 'Task Management — LLD',
+    category: 'System Design',
+    company: 'Hands-on system-design exercises',
+    summary: 'Task entities, assignment, status transitions, search, sorting, pagination and concurrent changes.',
+    problem: 'Design a maintainable solution with explicit state, component responsibilities and operational trade-offs.',
+    approach: ['Task entities, assignment, status transitions, search, sorting, pagination and concurrent changes.'],
+    impact: 'Domain modelling and Strategy pattern',
+    stack: ['TypeScript', 'HLD / LLD', 'SOLID'],
+    diagram: ['Task UI', 'Search / Sort', 'Task Service', 'Database'],
+    tradeoff: 'Balance complexity, reliability, maintainability and real-world scaling constraints.',
+  },
+  {
+    slug: 'pubsub-lld',
+    title: 'Publish–Subscribe System — LLD',
+    category: 'System Design',
+    company: 'Hands-on system-design exercises',
+    summary: 'Topics, subscribers, subscription mapping, dispatch, durable versus ephemeral delivery and retry handling.',
+    problem: 'Design a maintainable solution with explicit state, component responsibilities and operational trade-offs.',
+    approach: [
+      'Topics, subscribers, subscription mapping, dispatch, durable versus ephemeral delivery and retry handling.',
+    ],
+    impact: 'Observer, Pub/Sub, Kafka, SQS and Redis Streams',
+    stack: ['TypeScript', 'HLD / LLD', 'SOLID'],
+    diagram: ['Publisher', 'Broker / Topic', 'Subscriptions', 'Consumers'],
+    tradeoff: 'Balance complexity, reliability, maintainability and real-world scaling constraints.',
+  },
+  {
+    slug: 'url-shortener-hld',
+    title: 'URL Shortener — HLD',
+    category: 'System Design',
+    company: 'Hands-on system-design exercises',
+    summary: 'Read-heavy URL redirects, API contracts, short-code generation, capacity planning, caching and data persistence.',
+    problem: 'Design a maintainable solution with explicit state, component responsibilities and operational trade-offs.',
+    approach: [
+      'Read-heavy URL redirects, API contracts, short-code generation, capacity planning, caching and data persistence.',
+    ],
+    impact: 'Caching, load balancing and database indexing',
+    stack: ['TypeScript', 'HLD / LLD', 'SOLID'],
+    diagram: ['Client', 'Load Balancer', 'Redis / API', 'URL Store'],
+    tradeoff: 'Balance complexity, reliability, maintainability and real-world scaling constraints.',
+  },
+  {
+    slug: 'distributed-systems-hld',
+    title: 'Distributed Systems Reliability Lab — HLD',
+    category: 'System Design',
+    company: 'Hands-on system-design exercises',
+    summary:
+      'Load balancing, horizontal scaling, Redis caching, replication, idempotency, message ordering, DLQ, outbox and Saga workflows.',
+    problem: 'Design a maintainable solution with explicit state, component responsibilities and operational trade-offs.',
+    approach: [
+      'Load balancing, horizontal scaling, Redis caching, replication, idempotency, message ordering, DLQ, outbox and Saga workflows.',
+    ],
+    impact: 'HLD exercises for reliable and eventually consistent services',
+    stack: ['TypeScript', 'HLD / LLD', 'SOLID'],
+    diagram: ['Gateway', 'Services', 'Queue / Cache', 'Database'],
+    tradeoff: 'Balance complexity, reliability, maintainability and real-world scaling constraints.',
+  },
+  {
+    slug: 'rag-pipeline',
+    title: 'Document Q&A & RAG Pipeline',
+    category: 'AI',
+    company: 'Independent AI learning / prototypes',
+    summary:
+      'Document loading, chunking, embeddings, vector retrieval and grounded prompt construction explored through LangChain workflows.',
+    problem: 'Design a maintainable solution with explicit state, component responsibilities and operational trade-offs.',
+    approach: [
+      'Document loading, chunking, embeddings, vector retrieval and grounded prompt construction explored through LangChain workflows.',
+    ],
+    impact: 'RAG pipeline and ChatPromptTemplate exploration',
+    stack: ['LangChain', 'LangGraph', 'LangSmith', 'RAG', 'Python'],
+    diagram: ['Documents', 'Chunks / Embed', 'Retriever', 'LLM Answer'],
+    tradeoff: 'Balance complexity, reliability, maintainability and real-world scaling constraints.',
+  },
+  {
+    slug: 'langgraph-agents',
+    title: 'LangGraph Stateful Chatbot & Agents',
+    category: 'AI',
+    company: 'Independent AI learning / prototypes',
+    summary:
+      'LangGraph state, conditional edges, tool calling, chat memory, structured responses and LangSmith tracing/evaluation patterns.',
+    problem: 'Design a maintainable solution with explicit state, component responsibilities and operational trade-offs.',
+    approach: [
+      'LangGraph state, conditional edges, tool calling, chat memory, structured responses and LangSmith tracing/evaluation patterns.',
+    ],
+    impact: 'Hands-on AI agent and conversational workflow studies',
+    stack: ['LangChain', 'LangGraph', 'LangSmith', 'RAG', 'Python'],
+    diagram: ['Chat Input', 'Graph State', 'Retrieval / Tools', 'LLM / Tracing'],
+    tradeoff: 'Balance complexity, reliability, maintainability and real-world scaling constraints.',
+  },
+];
+
+export const designProjectNames = {
+  hld: [
+    'URL Shortener',
+    'Load Balancer & Horizontal Scaling',
+    'Caching with Redis',
+    'Distributed Messaging with Kafka / SNS / SQS',
+    'Distributed Transactions & Saga',
+    'API Gateway & Authentication',
+    'Object Storage Architecture',
+    'Scalable WebSocket / Chat Architecture',
+  ],
+  lld: [
+    'Parking Lot',
+    'ATM Machine',
+    'Task Management System',
+    'Publish–Subscribe System',
+    'Strategy Design Pattern',
+    'State Design Pattern',
+    'OOP & SOLID Design',
+  ],
+  llm: [
+    'RAG / Document Q&A Pipeline',
+    'LangChain Prompt & Retrieval Chains',
+    'LangGraph Stateful Chatbot',
+    'Tool-Calling AI Agent',
+    'ChatPromptTemplate & Conversation Memory',
+    'LangSmith Tracing and Evaluation',
+  ],
+};
+
+export const certifications = [
+  'AWS Certified Cloud Practitioner',
+  'AWS Certified Solutions Architect – Associate',
+];
