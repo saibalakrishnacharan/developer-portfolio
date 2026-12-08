@@ -47,7 +47,11 @@ export default function Portfolio() {
                 <a className="btn primary" href="#projects">
                   Explore my work →
                 </a>
-                <a className="btn" href={profile.resume} download>
+                <a
+                  className="btn"
+                  href={profile.resume}
+                  download="Sai_Bala_Krishna_Charan_Kovvuru_Resume.pdf"
+                >
                   Download resume
                 </a>
                 <a className="btn" href={profile.linkedin} target="_blank" rel="noreferrer">
@@ -73,6 +77,42 @@ export default function Portfolio() {
         </section>
 
         <div className="shell">
+          <section id="architecture" className="section">
+            <p className="eyebrow">Platform overview</p>
+            <h2 className="text-4xl font-bold mt-2">{arch.title}</h2>
+            <p className="muted mt-3 mb-6 max-w-3xl">{arch.subtitle}</p>
+
+            <figure className="arch-figure">
+              <img
+                src={arch.image}
+                alt="Enterprise platform architecture: Angular frontend, NestJS core platform, Python FastAPI AI services, data/messaging, cloud and observability"
+                className="arch-image"
+                width={1200}
+                height={1400}
+              />
+              <figcaption className="muted text-sm mt-3">
+                NestJS product microservices and Python/FastAPI AI services on shared data, messaging and cloud
+                infrastructure.
+              </figcaption>
+            </figure>
+
+            <div className="arch mt-8">
+              <div className="arch-backends">
+                {arch.backends.map((backend) => (
+                  <div className={`arch-card arch-${backend.tone}`} key={backend.title}>
+                    <p className="arch-backend-title">{backend.title}</p>
+                    <p className="muted text-sm mb-4">{backend.subtitle}</p>
+                    <ul className="arch-list">
+                      {backend.items.map((item) => (
+                        <li key={item}>{item}</li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </section>
+
           <section id="projects" className="section">
             <p className="eyebrow">01 / Selected work</p>
             <h2 className="text-4xl font-bold mt-2">Engineering case studies</h2>
@@ -118,116 +158,6 @@ export default function Portfolio() {
                   </motion.article>
                 ))}
             </div>
-          </section>
-
-          <section id="architecture" className="section">
-            <p className="eyebrow">Platform overview</p>
-            <h2 className="text-4xl font-bold mt-2">{arch.title}</h2>
-            <p className="muted mt-3 mb-6 max-w-3xl">{arch.subtitle}</p>
-
-            <div className="arch">
-              <div className="arch-layer">
-                <p className="arch-label">{arch.frontend.title}</p>
-                <div className="arch-card arch-frontend">
-                  <div className="flex flex-wrap gap-2">
-                    {arch.frontend.items.map((item) => (
-                      <span className="pill" key={item}>
-                        {item}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-              </div>
-
-              <div className="arch-flow" aria-hidden>
-                ↓
-              </div>
-
-              <div className="arch-backends">
-                {arch.backends.map((backend) => (
-                  <div className={`arch-card arch-${backend.tone}`} key={backend.title}>
-                    <p className="arch-backend-title">{backend.title}</p>
-                    <p className="muted text-sm mb-4">{backend.subtitle}</p>
-                    <ul className="arch-list">
-                      {backend.items.map((item) => (
-                        <li key={item}>{item}</li>
-                      ))}
-                    </ul>
-                  </div>
-                ))}
-              </div>
-
-              <div className="arch-flow" aria-hidden>
-                ↕
-              </div>
-
-              <div className="arch-layer">
-                <p className="arch-label">{arch.data.title}</p>
-                <div className="arch-card">
-                  <p className="text-sm font-bold mb-2">Stores</p>
-                  <div className="flex flex-wrap gap-2 mb-4">
-                    {arch.data.stores.map((item) => (
-                      <span className="pill" key={item}>
-                        {item}
-                      </span>
-                    ))}
-                  </div>
-                  <p className="text-sm font-bold mb-2">Messaging</p>
-                  <div className="flex flex-wrap gap-2">
-                    {arch.data.messaging.map((item) => (
-                      <span className="pill" key={item}>
-                        {item}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-              </div>
-
-              <div className="arch-flow" aria-hidden>
-                ↓
-              </div>
-
-              <div className="arch-layer">
-                <p className="arch-label">{arch.cloud.title}</p>
-                <div className="arch-card">
-                  <div className="flex flex-wrap gap-2">
-                    {arch.cloud.items.map((item) => (
-                      <span className="pill" key={item}>
-                        {item}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-              </div>
-
-              <div className="arch-flow" aria-hidden>
-                ↓
-              </div>
-
-              <div className="arch-layer">
-                <p className="arch-label">{arch.observability.title}</p>
-                <div className="arch-card arch-obs">
-                  <div className="flex flex-wrap gap-2">
-                    {arch.observability.items.map((item) => (
-                      <span className="pill" key={item}>
-                        {item}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <figure className="arch-figure mt-8">
-              <img
-                src={arch.image}
-                alt="Enterprise platform architecture: Angular frontend, NestJS core platform, Python FastAPI AI services, data/messaging, cloud and observability"
-                className="arch-image"
-              />
-              <figcaption className="muted text-sm mt-3">
-                Reference architecture diagram for NestJS product services and Python/FastAPI AI workloads.
-              </figcaption>
-            </figure>
           </section>
 
           <section id="design-labs" className="section">

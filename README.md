@@ -10,8 +10,8 @@ Personal portfolio built with **Next.js 15, React 19, TypeScript, Tailwind CSS, 
 - Five project case studies at `/projects/[slug]` with conceptual architecture diagrams
 - Light/dark colour-theme toggle
 - SEO metadata, `robots.txt` and sitemap
-- Downloadable resume at `/Sai_Bala_Krishna_Charan_Kovvuru_Resume.pdf` (also mirrored at `/resume.pdf`)
-- Platform architecture section (NestJS + Python/FastAPI stack diagram)
+- Downloadable resume at `/Sai_Bala_Krishna_Charan_Kovvuru_Resume.pdf`
+- Platform architecture diagram (NestJS + Python/FastAPI) near the top of the home page
 
 ## Edit portfolio information
 
@@ -21,8 +21,8 @@ Personal portfolio built with **Next.js 15, React 19, TypeScript, Tailwind CSS, 
 | `components/Portfolio.tsx` | Hero, experience, education, achievements, home page layout |
 | `app/projects/[slug]/page.tsx` | Detailed case-study page structure and diagram |
 | `app/globals.css` | Colours, spacing, typography and responsive styles |
-| `public/Sai_Bala_Krishna_Charan_Kovvuru_Resume.pdf` | Primary downloadable resume |
-| `public/diagrams/platform-architecture.png` | Platform architecture reference image |
+| `public/Sai_Bala_Krishna_Charan_Kovvuru_Resume.pdf` | Only downloadable resume (download filename matches) |
+| `public/diagrams/platform-architecture.png` | Platform architecture diagram shown on home page |
 | `app/layout.tsx` | SEO metadata |
 
 ## Run locally

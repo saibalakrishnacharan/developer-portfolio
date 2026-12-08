@@ -17,6 +17,7 @@
 .arch-list li{border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:13px;background:var(--bg)}
 .arch-flow{text-align:center;color:var(--muted);font-size:18px;line-height:1}
 .arch-figure{margin:0}
-.arch-image{width:100%;height:auto;border-radius:18px;border:1px solid var(--line);background:var(--panel);display:block}
+.arch-image{width:100%;max-width:920px;height:auto;border-radius:18px;border:1px solid var(--line);background:#fff;display:block;margin:0 auto;box-shadow:0 10px 40px rgba(20,40,34,.08)}
+.arch-figure{margin:0;text-align:center}
 @media(max-width:640px){.hero{padding:56px 0 32px}.section{padding:40px 0}.panel{padding:20px}.arch-backends{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
